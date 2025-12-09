@@ -1,0 +1,104 @@
+/* Basic Reset */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #000000;
+  color: #fff;
+}
+
+/* Glassmorphism Navbar */
+.glass-nav {
+  backdrop-filter: blur(12px);
+  background: rgba(255,255,255,0.05);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  padding: 18px 0;
+}
+
+.brand-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Footer Container */
+.astro-footer {
+  background: #120022;
+  color: #fff;
+  padding: 40px 20px;
+  text-align: left;
+  font-family: "Poppins", sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-section {
+  width: 30%;
+  min-width: 250px;
+  margin-bottom: 20px;
+}
+
+.footer-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #f5d76e;
+}
+
+.footer-section h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #f5d76e;
+}
+
+/* Social Links */
+.social-links a {
+  display: inline-block;
+  margin-right: 15px;
+  color: #f5d76e;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  color: #fff;
+}
+
+/* Bottom Bar */
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  font-size: 14px;
+  color: #ccc;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+  .footer-section {
+    width: 100%;
+  }
+}
+
